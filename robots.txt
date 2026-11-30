@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dima12345654321.github.io/syntra/sitemap.xml
