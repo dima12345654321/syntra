@@ -30,7 +30,7 @@
   "sameAs": ["https://t.me/diimakubli"]
 }
 </script>
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css?v=2">
 </head>
 <body>
 
@@ -48,66 +48,98 @@
     <symbol id="i-phone" viewBox="0 0 24 24"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
     <symbol id="i-tg" viewBox="0 0 24 24"><path fill="currentColor" d="M21.5 4.3 2.9 11.5c-1.2.5-1.2 1.2-.2 1.5l4.8 1.5 1.8 5.6c.2.6.4.8.9.8.4 0 .6-.2.9-.4l2.3-2.2 4.8 3.5c.9.5 1.5.2 1.7-.8l3.1-14.7c.3-1.3-.5-1.9-1.5-1.5zM8.8 14.2l9.4-5.9c.5-.3.9-.1.5.2l-8 7.3-.3 3.4z"/></symbol>
     <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-bell" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 16V11a6 6 0 1 1 12 0v5l2 2H4zM10 21h4"/></symbol>
+    <symbol id="i-car" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 16h14M3 16v-4l2-5h14l2 5v4h-2M5 16H3M7 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4zM17 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4z"/></symbol>
+    <symbol id="i-sync" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M20 7h-9a6 6 0 0 0-6 6M4 17h9a6 6 0 0 0 6-6M17 4l3 3-3 3M7 20l-3-3 3-3"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
   </defs>
 </svg>
 
 <header class="nav">
+  <div class="progress" aria-hidden="true"></div>
   <div class="wrap">
-    <a class="logo" href="#"><i></i>SYNTRA</a>
+    <a class="logo" href="#top"><i></i>SYNTRA</a>
     <nav>
       <a href="#what">Что делаем</a>
-      <a href="#works">Работы</a>
+      <a href="#works">Примеры</a>
       <a href="#how">Как работаем</a>
       <a href="#price">Стоимость</a>
       <a href="#faq">Вопросы</a>
     </nav>
-    <a class="call" href="#contact">Связаться</a>
+    <a class="call magnetic" href="#contact">Связаться</a>
   </div>
 </header>
 
 <main>
-<section class="hero">
+<section class="hero" id="top">
+  <canvas class="net-canvas" aria-hidden="true"></canvas>
   <div class="wrap">
-    <div>
-      <div class="badge">Автоматизация бизнеса</div>
-      <h1>Рутину — машинам.<br><span class="grad">Время — вам.</span></h1>
-      <p class="lead">Находим задачи, которые ваши сотрудники каждый день делают руками, и переводим их на автомат: заявки, отчёты, счета, CRM, склад.</p>
-      <div class="cta">
-        <a class="btn primary" href="https://t.me/diimakubli" target="_blank" rel="noopener">Обсудить задачу</a>
-        <a class="btn light" href="#works">Примеры работ</a>
+    <div class="hero-copy">
+      <div class="badge in in-1">Автоматизация бизнеса</div>
+      <h1><span class="ln"><span>Рутину — машинам.</span></span><span class="ln"><span class="grad">Время — вам.</span></span></h1>
+      <p class="lead in in-3">Находим задачи, которые ваши сотрудники каждый день делают руками, и переводим их на автомат: заявки, отчёты, счета, CRM, склад.</p>
+      <div class="cta in in-4">
+        <a class="btn primary magnetic" href="#contact">Обсудить задачу <svg><use href="#i-arrow"/></svg></a>
+        <a class="btn light" href="#works">Примеры задач</a>
       </div>
-      <div class="chips">
-        <span class="t-blue">amoCRM</span><span class="t-green">1С</span><span class="t-orange">Kaspi</span><span class="t-sky">Telegram</span><span class="t-purple">Битрикс24</span><span class="t-yellow">Google Таблицы</span>
-      </div>
+      <p class="hint in in-5"><span class="dot"></span><span>Схема живая: так заявки проходят через автоматизацию. <span class="hint-hover">Наведите курсор или кликните по ней.</span><span class="hint-touch">Коснитесь её.</span></span></p>
     </div>
-
-    <div class="device" aria-hidden="true">
-      <div class="screen">
-        <div class="island"></div>
-        <div class="status"><span>9:41</span><span>●●● ▮</span></div>
-        <div class="clock"><div class="d">Понедельник, 30 ноября</div><div class="t">9:41</div></div>
-        <div class="notes">
-          <div class="note"><div class="app a-blue"><svg><use href="#i-inbox"/></svg></div><div><b>amoCRM <i>сейчас</i></b><p>Новая заявка с сайта. Сделка создана, менеджер назначен.</p></div></div>
-          <div class="note"><div class="app a-green"><svg><use href="#i-doc"/></svg></div><div><b>Счета <i>2 мин</i></b><p>Счёт №1042 отправлен клиенту на почту.</p></div></div>
-          <div class="note"><div class="app a-orange"><svg><use href="#i-chart"/></svg></div><div><b>Отчёт <i>9:00</i></b><p>Выручка за вчера: 1 284 000 ₸. Сводка у директора.</p></div></div>
-          <div class="note"><div class="app a-purple"><svg><use href="#i-box"/></svg></div><div><b>Склад <i>8:30</i></b><p>3 позиции заканчиваются. Заказ подготовлен.</p></div></div>
-        </div>
-      </div>
-    </div>
+    <div class="net-stage" role="img" aria-label="Схема: заявки с сайта, WhatsApp, Instagram и Kaspi попадают в CRM, а оттуда автоматически уходят отчёты, счета, проводки в 1С и заказы на склад."></div>
   </div>
+  <a class="scroll-cue" href="#pain" aria-label="Листать вниз"><span></span></a>
 </section>
 
-<section class="band">
+<div class="marquee" aria-label="Сервисы, с которыми работаем">
+  <div class="mq-row">
+    <div class="mq-track">
+      <ul><li class="t-green">1С</li><li class="t-orange">Kaspi</li><li class="t-purple">Wildberries</li><li class="t-blue">Ozon</li><li class="t-blue">amoCRM</li><li class="t-sky">Битрикс24</li><li class="t-green">Google Таблицы</li></ul>
+      <ul aria-hidden="true"><li class="t-green">1С</li><li class="t-orange">Kaspi</li><li class="t-purple">Wildberries</li><li class="t-blue">Ozon</li><li class="t-blue">amoCRM</li><li class="t-sky">Битрикс24</li><li class="t-green">Google Таблицы</li></ul>
+    </div>
+  </div>
+  <div class="mq-row rev">
+    <div class="mq-track">
+      <ul><li class="t-green">Excel</li><li class="t-yellow">МойСклад</li><li class="t-pink">iiko</li><li class="t-purple">YCLIENTS</li><li class="t-sky">Telegram</li><li class="t-green">WhatsApp</li><li class="t-pink">Instagram</li></ul>
+      <ul aria-hidden="true"><li class="t-green">Excel</li><li class="t-yellow">МойСклад</li><li class="t-pink">iiko</li><li class="t-purple">YCLIENTS</li><li class="t-sky">Telegram</li><li class="t-green">WhatsApp</li><li class="t-pink">Instagram</li></ul>
+    </div>
+  </div>
+</div>
+
+<section class="band" id="pain">
   <div class="wrap">
     <div class="sec-head reveal">
       <div><div class="kick c-pink">Знакомо?</div><h2>Каждый день одно и то же.</h2></div>
+      <button class="switch" type="button" role="switch" aria-checked="false" aria-label="Показать, как это работает с автоматизацией">
+        <span class="sw-l">Вручную</span><span class="sw-track"><span class="sw-knob"></span></span><span class="sw-r">С SYNTRA</span>
+      </button>
     </div>
-    <div class="pain">
-      <div class="pcard reveal"><div class="app a-blue"><svg><use href="#i-user"/></svg></div><div><b>Менеджер</b><p>Копирует заявки из мессенджеров в таблицу и CRM.</p></div></div>
-      <div class="pcard reveal"><div class="app a-pink"><svg><use href="#i-calc"/></svg></div><div><b>Бухгалтер</b><p>Собирает счета и акты в Word, вбивает реквизиты.</p></div></div>
-      <div class="pcard reveal"><div class="app a-yellow"><svg><use href="#i-crown"/></svg></div><div><b>Директор</b><p>Ждёт отчёт по выручке до обеда.</p></div></div>
+    <div class="pain-grid" data-mode="manual">
+      <div class="pain">
+        <div class="pcard reveal"><div class="app a-blue"><svg><use href="#i-user"/></svg></div><div><b>Менеджер</b><p class="m">Копирует заявки из мессенджеров в таблицу и CRM.</p><p class="a">Заявки сами падают в CRM. Менеджер сразу звонит клиенту.</p></div></div>
+        <div class="pcard reveal"><div class="app a-pink"><svg><use href="#i-calc"/></svg></div><div><b>Бухгалтер</b><p class="m">Собирает счета и акты в Word, вбивает реквизиты.</p><p class="a">Счёт и акт собираются из сделки одной кнопкой.</p></div></div>
+        <div class="pcard reveal"><div class="app a-yellow"><svg><use href="#i-crown"/></svg></div><div><b>Директор</b><p class="m">Ждёт отчёт по выручке до обеда.</p><p class="a">В 9:00 отчёт уже в Telegram, с графиком.</p></div></div>
+        <div class="pain-out reveal"><div class="app a-green app-sm"><svg><use href="#i-check"/></svg></div><div>Всё это может работать само. <span>Люди занимаются тем, за что им платят.</span></div></div>
+      </div>
+
+      <div class="device reveal" aria-hidden="true">
+        <div class="screen">
+          <div class="island"></div>
+          <div class="status"><span>9:41</span><span>●●● ▮</span></div>
+          <div class="clock"><div class="d">Понедельник, 30 ноября</div><div class="t">9:41</div></div>
+          <div class="notes notes-m">
+            <div class="note bad"><div class="app a-pink"><svg><use href="#i-chat"/></svg></div><div><b>WhatsApp <i>2 ч назад</i></b><p>Здравствуйте, вы ещё работаете? Жду ответа…</p></div></div>
+            <div class="note bad"><div class="app a-orange"><svg><use href="#i-chart"/></svg></div><div><b>Директор <i>11:40</i></b><p>Где отчёт за вчера?</p></div></div>
+            <div class="note bad"><div class="app a-yellow"><svg><use href="#i-doc"/></svg></div><div><b>Клиент <i>вчера</i></b><p>Счёт так и не пришёл. Мы уходим к другим.</p></div></div>
+            <div class="note bad"><div class="app a-purple"><svg><use href="#i-box"/></svg></div><div><b>Склад <i>вчера</i></b><p>Товар закончился, а продажи идут.</p></div></div>
+          </div>
+          <div class="notes notes-a">
+            <div class="note"><div class="app a-blue"><svg><use href="#i-inbox"/></svg></div><div><b>amoCRM <i>сейчас</i></b><p>Новая заявка с сайта. Сделка создана, менеджер назначен.</p></div></div>
+            <div class="note"><div class="app a-green"><svg><use href="#i-doc"/></svg></div><div><b>Счета <i>2 мин</i></b><p>Счёт №1042 отправлен клиенту на почту.</p></div></div>
+            <div class="note"><div class="app a-orange"><svg><use href="#i-chart"/></svg></div><div><b>Отчёт <i>9:00</i></b><p>Выручка за вчера: 1 284 000 ₸. Сводка у директора.</p></div></div>
+            <div class="note"><div class="app a-purple"><svg><use href="#i-box"/></svg></div><div><b>Склад <i>8:30</i></b><p>3 позиции заканчиваются. Заказ подготовлен.</p></div></div>
+          </div>
+        </div>
+      </div>
     </div>
-    <div class="pain-out reveal"><div class="app a-green app-sm"><svg><use href="#i-check"/></svg></div><div>Всё это может работать само. <span>Люди занимаются тем, за что им платят.</span></div></div>
   </div>
 </section>
 
@@ -118,84 +150,150 @@
       <p>Без коробочных решений: смотрим, как устроена работа у вас, и убираем лишние ручные действия.</p>
     </div>
     <div class="grid">
-      <div class="tile reveal"><div class="app a-blue"><svg><use href="#i-inbox"/></svg></div><h3>Заявки и CRM</h3><p>Заявки с сайта, Instagram, WhatsApp и звонков сами попадают в CRM. Клиент получает ответ за минуту.</p></div>
-      <div class="tile reveal"><div class="app a-sky"><svg><use href="#i-chat"/></svg></div><h3>Telegram-боты</h3><p>Запись, приём заказов, ответы на частые вопросы, статус доставки.</p></div>
-      <div class="tile reveal"><div class="app a-green"><svg><use href="#i-doc"/></svg></div><h3>Документы</h3><p>Счета, договоры, акты и накладные собираются по шаблону из данных сделки.</p></div>
-      <div class="tile reveal"><div class="app a-orange"><svg><use href="#i-chart"/></svg></div><h3>Отчёты</h3><p>Выручка, продажи, остатки. Каждое утро в Telegram, без ручного сведения таблиц.</p></div>
-      <div class="tile reveal"><div class="app a-purple"><svg><use href="#i-box"/></svg></div><h3>Склад</h3><p>Остатки, списания, напоминания о закупке, сверка с маркетплейсами.</p></div>
-      <div class="tile reveal"><div class="app a-pink"><svg><use href="#i-link"/></svg></div><h3>Интеграции</h3><p>Если данные из одной программы переносят в другую руками, это можно связать напрямую.</p></div>
-      <div class="tile wide reveal">
-        <div class="tx"><h3>Работаем с тем, что у вас уже есть</h3></div>
-        <div class="tags"><span class="t-green">1С</span><span class="t-orange">Kaspi</span><span class="t-purple">Wildberries</span><span class="t-blue">Ozon</span><span class="t-blue">amoCRM</span><span class="t-sky">Битрикс24</span><span class="t-green">Google Таблицы</span><span class="t-green">Excel</span><span class="t-yellow">МойСклад</span><span class="t-pink">iiko</span><span class="t-purple">YCLIENTS</span><span class="t-sky">Telegram</span><span class="t-green">WhatsApp</span></div>
-      </div>
+      <div class="tile spot reveal"><div class="app a-blue"><svg><use href="#i-inbox"/></svg></div><h3>Заявки и CRM</h3><p>Заявки с сайта, Instagram, WhatsApp и звонков сами попадают в CRM. Клиент получает ответ за минуту.</p></div>
+      <div class="tile spot reveal"><div class="app a-sky"><svg><use href="#i-chat"/></svg></div><h3>Telegram-боты</h3><p>Запись, приём заказов, ответы на частые вопросы, статус доставки.</p></div>
+      <div class="tile spot reveal"><div class="app a-green"><svg><use href="#i-doc"/></svg></div><h3>Документы</h3><p>Счета, договоры, акты и накладные собираются по шаблону из данных сделки.</p></div>
+      <div class="tile spot reveal"><div class="app a-orange"><svg><use href="#i-chart"/></svg></div><h3>Отчёты</h3><p>Выручка, продажи, остатки. Каждое утро в Telegram, без ручного сведения таблиц.</p></div>
+      <div class="tile spot reveal"><div class="app a-purple"><svg><use href="#i-box"/></svg></div><h3>Склад</h3><p>Остатки, списания, напоминания о закупке, сверка с маркетплейсами.</p></div>
+      <div class="tile spot reveal"><div class="app a-pink"><svg><use href="#i-link"/></svg></div><h3>Интеграции</h3><p>Если данные из одной программы переносят в другую руками, это можно связать напрямую.</p></div>
     </div>
   </div>
 </section>
 
-<section id="works" class="band">
+<section class="stats-sec pt0">
   <div class="wrap">
-    <div class="sec-head reveal">
-      <div><div class="kick c-orange">Работы</div><h2>Было → стало.</h2></div>
-      <p>Типовые задачи, с которыми к нам приходят. Названия клиентов не раскрываем.</p>
+    <div class="stats">
+      <div class="stat reveal"><strong><span class="count" data-to="13">13</span>+</strong><p>сервисов, которые связываем между собой</p></div>
+      <div class="stat reveal"><strong><span class="count" data-to="2">2</span>–<span class="count" data-to="6">6</span> <small>нед.</small></strong><p>на связку нескольких систем, простые задачи — быстрее</p></div>
+      <div class="stat reveal"><strong><span class="count" data-to="1">1</span> <small>мес.</small></strong><p>поддержки уже входит в стоимость</p></div>
+      <div class="stat reveal"><strong><span class="count" data-to="5">5</span>+</strong><p>стран СНГ, работаем полностью удалённо</p></div>
     </div>
-    <div class="works">
+  </div>
+</section>
 
-      <div class="case reveal">
-        <div class="top"><div class="app a-sky"><svg><use href="#i-chat"/></svg></div><div><div class="k">Сеть салонов красоты · 4 филиала</div><h3>Запись через Telegram-бота</h3></div></div>
-        <p>Администраторы весь день отвечали в мессенджерах. Теперь клиент сам выбирает мастера и время, бот напоминает о визите.</p>
-        <div class="mock chat">
-          <div class="msg in">Выберите услугу 👇</div>
-          <div class="kb"><span>Стрижка</span><span>Маникюр</span><span>Окрашивание</span></div>
-          <div class="msg out">Маникюр, завтра 14:30</div>
-          <div class="msg in">Готово ✓ Записали вас к Айгерим. Напомним накануне.</div>
+<section id="works" class="band works-sec">
+  <div class="works-pin">
+    <div class="works-sticky">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <div><div class="kick c-orange">Примеры</div><h2>Было → стало.</h2></div>
+          <p>Типовые задачи, которые мы берём в работу. Цифры — ориентир для небольшой компании, точный эффект считаем на разборе.</p>
         </div>
-        <div class="ba"><div class="b"><small>БЫЛО</small><strong>5 ч/день</strong></div><span class="arr">→</span><div class="a"><small>СТАЛО</small><strong>40 мин</strong></div></div>
       </div>
+      <div class="works-viewport">
+        <div class="works">
 
-      <div class="case reveal">
-        <div class="top"><div class="app a-blue"><svg><use href="#i-inbox"/></svg></div><div><div class="k">Интернет-магазин техники</div><h3>Kaspi и сайт — в одну CRM</h3></div></div>
-        <p>Два сотрудника переносили заказы вручную, часть терялась. Теперь всё попадает в amoCRM само, остатки обновляются везде.</p>
-        <div class="mock">
-          <table class="tbl">
-            <tr><th>Заказ</th><th>Откуда</th><th>Сумма</th><th>Статус</th></tr>
-            <tr><td>#8812</td><td>Kaspi</td><td>46 900 ₸</td><td><span class="pill">в CRM</span></td></tr>
-            <tr><td>#8813</td><td>Сайт</td><td>12 400 ₸</td><td><span class="pill">в CRM</span></td></tr>
-            <tr><td>#8814</td><td>Kaspi</td><td>98 000 ₸</td><td><span class="pill o">сборка</span></td></tr>
-          </table>
+          <article class="case">
+            <div class="top"><div class="app a-sky"><svg><use href="#i-chat"/></svg></div><div><div class="k">Салоны красоты</div><h3>Запись через Telegram-бота</h3></div></div>
+            <p>Администраторы весь день отвечают в мессенджерах. Бот даёт клиенту самому выбрать мастера и время и напоминает о визите.</p>
+            <div class="mock chat">
+              <div class="msg in">Выберите услугу 👇</div>
+              <div class="kb"><span>Стрижка</span><span class="pick">Маникюр</span><span>Окрашивание</span></div>
+              <div class="msg out">Маникюр, завтра 14:30</div>
+              <div class="msg in">Готово ✓ Записали вас к Айгерим. Напомним накануне.</div>
+            </div>
+            <div class="ba"><div class="b"><small>БЫЛО</small><strong>5 ч/день</strong></div><span class="arr">→</span><div class="a"><small>СТАЛО</small><strong>40 мин</strong></div></div>
+          </article>
+
+          <article class="case">
+            <div class="top"><div class="app a-blue"><svg><use href="#i-inbox"/></svg></div><div><div class="k">Интернет-магазины</div><h3>Kaspi и сайт — в одну CRM</h3></div></div>
+            <p>Сотрудники переносят заказы вручную, часть теряется. После связки всё попадает в amoCRM само, остатки обновляются везде.</p>
+            <div class="mock">
+              <table class="tbl">
+                <tr><th>Заказ</th><th>Откуда</th><th>Сумма</th><th>Статус</th></tr>
+                <tr><td>#8812</td><td>Kaspi</td><td>46 900 ₸</td><td><span class="pill">в CRM</span></td></tr>
+                <tr><td>#8813</td><td>Сайт</td><td>12 400 ₸</td><td><span class="pill">в CRM</span></td></tr>
+                <tr><td>#8814</td><td>Kaspi</td><td>98 000 ₸</td><td><span class="pill o">сборка</span></td></tr>
+              </table>
+            </div>
+            <div class="ba"><div class="b"><small>ТЕРЯЕТСЯ</small><strong>~6 в неделю</strong></div><span class="arr">→</span><div class="a"><small>ПОСЛЕ</small><strong>0</strong></div></div>
+          </article>
+
+          <article class="case">
+            <div class="top"><div class="app a-orange"><svg><use href="#i-chart"/></svg></div><div><div class="k">Кофейни и рестораны</div><h3>Утренний отчёт для владельца</h3></div></div>
+            <p>Управляющий каждое утро час сводит выручку. Вместо этого в 9:00 владельцу приходит сводка по точкам с графиком.</p>
+            <div class="mock mock-bars">
+              <div class="rep-h"><b>1 284 000 ₸</b><em>▲ 12% к прошлой неделе</em></div>
+              <div class="bars">
+                <div class="h55 bg-orange"><span>Пн</span></div>
+                <div class="h70 bg-orange"><span>Вт</span></div>
+                <div class="h48 bg-orange"><span>Ср</span></div>
+                <div class="h82 bg-orange"><span>Чт</span></div>
+                <div class="h100 bg-pink"><span>Пт</span></div>
+                <div class="h90 bg-purple"><span>Сб</span></div>
+                <div class="h64 bg-purple"><span>Вс</span></div>
+              </div>
+            </div>
+            <div class="ba"><div class="b"><small>БЫЛО</small><strong>1 ч/день</strong></div><span class="arr">→</span><div class="a"><small>СТАЛО</small><strong>0 минут</strong></div></div>
+          </article>
+
+          <article class="case">
+            <div class="top"><div class="app a-green"><svg><use href="#i-doc"/></svg></div><div><div class="k">Оптовая торговля</div><h3>Счёт и договор за 10 секунд</h3></div></div>
+            <p>Менеджеры собирают документы в Word, копируя реквизиты. Одна кнопка в сделке делает всё и выгружает в 1С.</p>
+            <div class="mock flow">
+              <div class="node t-sky"><small>Битрикс24</small>Сделка</div><span class="arr">→</span>
+              <div class="node t-purple"><small>Шаблон</small>Счёт + договор</div><span class="arr">→</span>
+              <div class="node t-blue"><small>Почта</small>Клиенту</div><span class="arr">→</span>
+              <div class="node t-green"><small>1С</small>Учёт</div>
+            </div>
+            <div class="ba"><div class="b"><small>БЫЛО</small><strong>15–20 мин</strong></div><span class="arr">→</span><div class="a"><small>СТАЛО</small><strong>10 сек</strong></div></div>
+          </article>
+
+          <article class="case">
+            <div class="top"><div class="app a-pink"><svg><use href="#i-bell"/></svg></div><div><div class="k">Клиники и стоматологии</div><h3>Напоминания и подтверждение приёма</h3></div></div>
+            <p>Администратор обзванивает пациентов, часть всё равно не приходит. WhatsApp сам напоминает о визите и переносит запись по ответу.</p>
+            <div class="mock chat wa">
+              <div class="msg in">Напоминаем: завтра в 10:00 приём у стоматолога. Ответьте 1 — приду, 2 — перенести.</div>
+              <div class="msg out">2</div>
+              <div class="msg in">Свободно: чт 12:00, пт 16:30. Какое время удобно?</div>
+              <div class="msg out">пт 16:30</div>
+            </div>
+            <div class="ba"><div class="b"><small>ОБЗВОН</small><strong>2 ч/день</strong></div><span class="arr">→</span><div class="a"><small>СТАЛО</small><strong>0</strong></div></div>
+          </article>
+
+          <article class="case">
+            <div class="top"><div class="app a-purple"><svg><use href="#i-sync"/></svg></div><div><div class="k">Селлеры маркетплейсов</div><h3>Одинаковые остатки на Kaspi, WB и Ozon</h3></div></div>
+            <p>Товар продан на одной площадке, а на другой ещё висит в наличии. Остатки сверяются сами из МойСклад каждые несколько минут.</p>
+            <div class="mock">
+              <table class="tbl stock">
+                <tr><th>Товар</th><th>Kaspi</th><th>WB</th><th>Ozon</th></tr>
+                <tr><td>Наушники X2</td><td><span class="num">14</span></td><td><span class="num">14</span></td><td><span class="num">14</span></td></tr>
+                <tr><td>Чехол S24</td><td><span class="num">3</span></td><td><span class="num">3</span></td><td><span class="num">3</span></td></tr>
+                <tr><td>Зарядка 65W</td><td><span class="num z">0</span></td><td><span class="num z">0</span></td><td><span class="num z">0</span></td></tr>
+              </table>
+            </div>
+            <div class="ba"><div class="b"><small>СВЕРКА</small><strong>2 раза в день</strong></div><span class="arr">→</span><div class="a"><small>СТАЛО</small><strong>сама, всегда</strong></div></div>
+          </article>
+
+          <article class="case">
+            <div class="top"><div class="app a-yellow"><svg><use href="#i-car"/></svg></div><div><div class="k">Автосервисы</div><h3>Статус ремонта — клиенту в Telegram</h3></div></div>
+            <p>Клиенты звонят с вопросом «ну что там?». Каждый этап ремонта автоматически приходит им сообщением.</p>
+            <div class="mock track">
+              <div class="tstep done"><i></i><span>Приёмка</span><em>9:10</em></div>
+              <div class="tstep done"><i></i><span>Диагностика</span><em>10:25</em></div>
+              <div class="tstep now"><i></i><span>Ремонт</span><em>сейчас</em></div>
+              <div class="tstep"><i></i><span>Готово к выдаче</span><em>~15:00</em></div>
+            </div>
+            <div class="ba"><div class="b"><small>ЗВОНКОВ</small><strong>~20 в день</strong></div><span class="arr">→</span><div class="a"><small>СТАЛО</small><strong>единицы</strong></div></div>
+          </article>
+
+          <article class="case">
+            <div class="top"><div class="app a-indigo"><svg><use href="#i-crown"/></svg></div><div><div class="k">Отделы продаж</div><h3>Ни одной заявки без ответа</h3></div></div>
+            <p>Заявка висит, менеджер забыл, клиент ушёл. Система сама следит за сроком ответа и поднимает тревогу руководителю.</p>
+            <div class="mock alert">
+              <div class="al-row"><span class="al-dot ok"></span><span>Заявка #311 — ответ за 3 мин</span></div>
+              <div class="al-row"><span class="al-dot ok"></span><span>Заявка #312 — ответ за 6 мин</span></div>
+              <div class="al-row warn"><span class="al-dot"></span><span>Заявка #313 — 15 мин без ответа. РОП уведомлён</span></div>
+            </div>
+            <div class="ba"><div class="b"><small>ОТВЕТ</small><strong>2–3 часа</strong></div><span class="arr">→</span><div class="a"><small>СТАЛО</small><strong>до 15 мин</strong></div></div>
+          </article>
+
         </div>
-        <div class="ba"><div class="b"><small>ТЕРЯЛОСЬ</small><strong>~6 заказов/нед</strong></div><span class="arr">→</span><div class="a"><small>СЕЙЧАС</small><strong>0</strong></div></div>
       </div>
-
-      <div class="case reveal">
-        <div class="top"><div class="app a-orange"><svg><use href="#i-chart"/></svg></div><div><div class="k">Сеть кофеен · 7 точек</div><h3>Утренний отчёт для владельца</h3></div></div>
-        <p>Управляющий каждое утро час сводил выручку. Теперь в 9:00 владельцу приходит сводка по точкам с графиком.</p>
-        <div class="mock mock-bars">
-          <div class="rep-h"><b>1 284 000 ₸</b><em>▲ 12% к прошлой неделе</em></div>
-          <div class="bars">
-            <div class="h55 bg-orange"><span>Пн</span></div>
-            <div class="h70 bg-orange"><span>Вт</span></div>
-            <div class="h48 bg-orange"><span>Ср</span></div>
-            <div class="h82 bg-orange"><span>Чт</span></div>
-            <div class="h100 bg-pink"><span>Пт</span></div>
-            <div class="h90 bg-purple"><span>Сб</span></div>
-            <div class="h64 bg-purple"><span>Вс</span></div>
-          </div>
-        </div>
-        <div class="ba"><div class="b"><small>БЫЛО</small><strong>1 час каждый день</strong></div><span class="arr">→</span><div class="a"><small>СТАЛО</small><strong>0 минут</strong></div></div>
+      <div class="wrap works-foot">
+        <div class="wbar"><span></span></div>
+        <div class="wcount"><b>01</b> / 08</div>
       </div>
-
-      <div class="case reveal">
-        <div class="top"><div class="app a-green"><svg><use href="#i-doc"/></svg></div><div><div class="k">Оптовая компания · стройматериалы</div><h3>Счёт и договор за 10 секунд</h3></div></div>
-        <p>Менеджеры собирали документы в Word, копируя реквизиты. Теперь одна кнопка в сделке делает всё и выгружает в 1С.</p>
-        <div class="mock flow">
-          <div class="node t-sky"><small>Битрикс24</small>Сделка</div><span class="arr">→</span>
-          <div class="node t-purple"><small>Шаблон</small>Счёт + договор</div><span class="arr">→</span>
-          <div class="node t-blue"><small>Почта</small>Клиенту</div><span class="arr">→</span>
-          <div class="node t-green"><small>1С</small>Учёт</div>
-        </div>
-        <div class="ba"><div class="b"><small>БЫЛО</small><strong>15–20 мин</strong></div><span class="arr">→</span><div class="a"><small>СТАЛО</small><strong>10 сек</strong></div></div>
-      </div>
-
     </div>
   </div>
 </section>
@@ -207,24 +305,25 @@
       <p>Сначала разбираемся, потом считаем. Никаких обязательств до того, как вы увидите план.</p>
     </div>
     <div class="steps">
-      <div class="step reveal"><div class="n bg-sky">1</div><h3>Короткий разговор</h3><p>15–20 минут. Рассказываете, где уходит больше всего времени.</p></div>
-      <div class="step reveal"><div class="n bg-green">2</div><h3>Разбор процессов</h3><p>Специалист смотрит, какие сервисы у вас есть и что можно связать.</p></div>
-      <div class="step reveal"><div class="n bg-yellow">3</div><h3>План и стоимость</h3><p>Что сделаем, в какие сроки и сколько это стоит.</p></div>
-      <div class="step reveal"><div class="n bg-orange">4</div><h3>Запуск</h3><p>Настраиваем, обучаем сотрудников, остаёмся на поддержке.</p></div>
+      <div class="steps-line" aria-hidden="true"><span></span></div>
+      <div class="step"><div class="n bg-sky">1</div><h3>Короткий разговор</h3><p>15–20 минут. Рассказываете, где уходит больше всего времени.</p></div>
+      <div class="step"><div class="n bg-green">2</div><h3>Разбор процессов</h3><p>Специалист смотрит, какие сервисы у вас есть и что можно связать.</p></div>
+      <div class="step"><div class="n bg-yellow">3</div><h3>План и стоимость</h3><p>Что сделаем, в какие сроки и сколько это стоит.</p></div>
+      <div class="step"><div class="n bg-orange">4</div><h3>Запуск</h3><p>Настраиваем, обучаем сотрудников, остаёмся на поддержке.</p></div>
     </div>
   </div>
 </section>
 
 <section id="price" class="band">
   <div class="wrap two">
-    <div class="box reveal">
+    <div class="box spot reveal">
       <h2>Стоимость — <span class="grad">под ваш бизнес</span></h2>
       <p>Магазину на трёх сотрудников и сети с филиалами нужны разные решения. Цену называем после разбора и не меняем её в процессе. Зависит от:</p>
       <div class="factors tags">
         <span class="t-blue">размера компании</span><span class="t-purple">числа сотрудников</span><span class="t-orange">количества задач</span><span class="t-green">ваших сервисов</span><span class="t-pink">сроков</span><span class="t-sky">поддержки</span>
       </div>
     </div>
-    <div class="box reveal">
+    <div class="box spot reveal">
       <h2>Работаем удалённо по СНГ</h2>
       <p>Созвоны, доступы и настройка — онлайн. Оплата в удобной валюте.</p>
       <div class="geo tags">
@@ -252,18 +351,57 @@
 <section id="contact" class="pt0">
   <div class="wrap">
     <div class="contact-box reveal">
-      <h2>Расскажите, что у вас делается вручную.</h2>
-      <p>Скажем, можно ли это автоматизировать и во что обойдётся. Разговор ни к чему не обязывает.</p>
-      <div class="cards">
-        <a class="ccard" href="tel:+77771559993">
-          <div class="app a-green"><svg><use href="#i-phone"/></svg></div>
-          <div><small>Отдел разработки</small><strong>+7 777 155 99 93</strong></div>
-        </a>
-        <a class="ccard" href="https://t.me/diimakubli" target="_blank" rel="noopener">
-          <div class="app a-sky"><svg><use href="#i-tg"/></svg></div>
-          <div><small>Telegram</small><strong>@diimakubli</strong></div>
-        </a>
+      <div class="contact-copy">
+        <div class="kick c-orange">Заявка</div>
+        <h2>Расскажите, что у вас делается вручную.</h2>
+        <p>Скажем, можно ли это автоматизировать и во что обойдётся. Разговор ни к чему не обязывает.</p>
+        <div class="cards">
+          <a class="ccard" href="tel:+77771559993">
+            <div class="app a-green"><svg><use href="#i-phone"/></svg></div>
+            <div><small>Отдел разработки</small><strong>+7 777 155 99 93</strong></div>
+          </a>
+          <a class="ccard" href="https://t.me/diimakubli" target="_blank" rel="noopener">
+            <div class="app a-sky"><svg><use href="#i-tg"/></svg></div>
+            <div><small>Telegram</small><strong>@diimakubli</strong></div>
+          </a>
+        </div>
       </div>
+
+      <form class="lead-form" novalidate>
+        <div class="f-step">
+          <div class="field">
+            <input id="f-name" name="name" type="text" autocomplete="name" maxlength="80" required placeholder=" ">
+            <label for="f-name">Как вас зовут</label>
+          </div>
+          <div class="field">
+            <input id="f-contact" name="contact" type="text" autocomplete="tel" maxlength="80" required placeholder=" " aria-describedby="f-contact-hint">
+            <label for="f-contact">Телефон или @telegram</label>
+            <small id="f-contact-hint" class="f-hint">Ответим туда, где вам удобнее</small>
+          </div>
+          <fieldset class="f-tasks">
+            <legend>Что хотите автоматизировать?</legend>
+            <label class="chip"><input type="checkbox" name="tasks" value="Заявки и CRM"><span>Заявки и CRM</span></label>
+            <label class="chip"><input type="checkbox" name="tasks" value="Telegram-бот"><span>Telegram-бот</span></label>
+            <label class="chip"><input type="checkbox" name="tasks" value="Документы"><span>Документы</span></label>
+            <label class="chip"><input type="checkbox" name="tasks" value="Отчёты"><span>Отчёты</span></label>
+            <label class="chip"><input type="checkbox" name="tasks" value="Склад"><span>Склад</span></label>
+            <label class="chip"><input type="checkbox" name="tasks" value="Пока не знаю"><span>Пока не знаю</span></label>
+          </fieldset>
+          <div class="field">
+            <textarea id="f-msg" name="message" rows="3" maxlength="1000" placeholder=" "></textarea>
+            <label for="f-msg">Пара слов о задаче (необязательно)</label>
+          </div>
+          <div class="hp" aria-hidden="true"><label>Сайт<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+          <button class="btn primary submit magnetic" type="submit"><span class="s-txt">Отправить заявку</span><span class="s-spin" aria-hidden="true"></span><svg><use href="#i-arrow"/></svg></button>
+          <p class="f-note">Нажимая кнопку, вы соглашаетесь на обработку контактных данных для ответа на заявку.</p>
+          <p class="f-err" role="alert"></p>
+        </div>
+        <div class="f-done" tabindex="-1">
+          <svg class="done-mark" viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="24"/><path d="m15 27 7 7 15-16"/></svg>
+          <h3>Заявка у нас</h3>
+          <p>Свяжемся с вами в ближайшее время. Если срочно — пишите в <a href="https://t.me/diimakubli" target="_blank" rel="noopener">Telegram</a>.</p>
+        </div>
+      </form>
     </div>
   </div>
 </section>
@@ -276,6 +414,6 @@
   </div>
 </footer>
 
-<script src="main.js" defer></script>
+<script src="main.js?v=2" defer></script>
 </body>
 </html>
