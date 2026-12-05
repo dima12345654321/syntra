@@ -3,3 +3,6 @@ node_modules
 .env*
 .playwright-mcp
 .impeccable
+
+.vercel
+.env*
