@@ -54,7 +54,7 @@
       { label: '1С', short: '1С', cls: 't-yellow', c: '#ffe066', y0: .62, toast: ['a-yellow', 'i-calc', '1С', 'Оплата проведена, документы в учёте.'] },
       { label: 'Склад', short: 'Склад', cls: 't-purple', c: '#d38bff', y0: .87, toast: ['a-purple', 'i-box', 'Склад', '3 позиции заканчиваются. Заказ подготовлен.'] }
     ];
-    var HUB_COLORS = ['#ffb340', '#ff6482', '#c77dff'];
+    var HUB_COLORS = ['#3fb6ff', '#ff9f0a', '#64d2ff']; // logo colors: blue + orange
 
     // DOM labels (crisp text, styled with the site's chip colors)
     function nodeEl(n) {
@@ -70,7 +70,9 @@
     OUTPUTS.forEach(nodeEl);
     var hubEl = document.createElement('div');
     hubEl.className = 'net-hub';
-    hubEl.appendChild(document.createElement('i'));
+    var hubImg = document.createElement('img');
+    hubImg.src = 'logo-192.png'; hubImg.alt = ''; hubImg.width = 64; hubImg.height = 64;
+    hubEl.appendChild(hubImg);
     var hubB = document.createElement('b'); hubB.textContent = 'CRM';
     hubEl.appendChild(hubB);
     stage.appendChild(hubEl);
